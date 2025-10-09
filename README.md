@@ -59,7 +59,7 @@ Traditional wikis collapse disagreements into a single narrative. Truthmesh is b
 * **Object Storage**: S3‑compatible (for snapshots/archives)
 * **Auth**: Session/JWT (pluggable)
 
-Repo layout (suggested):
+Repo layout:
 
 ```
 /api           # FastAPI app
